@@ -6,7 +6,7 @@
 <title>LinkedIn Pathshala — LinkedIn প্রোফাইল অপটিমাইজেশন ও পার্সোনাল ব্র্যান্ডিং শেখার ফ্রি রিসোর্স হাব</title>
 <meta name="description" content="বাংলায় LinkedIn প্রোফাইল অপটিমাইজেশন, কনটেন্ট রাইটিং আর পার্সোনাল ব্র্যান্ডিং শেখার সেরা ফ্রি গাইড, টেমপ্লেট, চেকলিস্ট আর ভিডিও — ক্যাটাগরি ধরে সাজানো এক পেজে। Curated by Mehedi Akram, LinkedIn Ghostwriter.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://mehedi-akram.github.io/linkedin-resources-hub/">
+<link rel="canonical" href="https://mehedi-akram.github.io/linkedin-pathshala/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="LinkedIn Pathshala — বাংলায় LinkedIn শেখার ফ্রি রিসোর্স হাব">
 <meta property="og:description" content="বাংলায় LinkedIn প্রোফাইল অপটিমাইজেশন, কনটেন্ট রাইটিং আর পার্সোনাল ব্র্যান্ডিং শেখার ফ্রি গাইড, টেমপ্লেট আর ভিডিও — এক পেজে।">
@@ -27,68 +27,151 @@
 <style>
 :root{--maroon:#7A003F;--maroon-dark:#4D0028;--cream:#F5F0EC;--gold:#E8A838;--ink:#1A1118;}
 *{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
 body{background:var(--ink);color:var(--cream);font-family:'DM Sans','Tiro Bangla',sans-serif;min-height:100vh;}
 .glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse 80% 40% at 50% -5%, rgba(122,0,63,.55), transparent 65%),radial-gradient(ellipse 60% 30% at 85% 100%, rgba(122,0,63,.22), transparent 70%);z-index:0;}
-.wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:48px 24px 80px;}
-.eyebrow{font-family:'DM Sans';letter-spacing:.22em;font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;text-align:center;margin-bottom:14px;}
-h1{font-family:'Fraunces','Tiro Bangla',serif;font-size:clamp(30px,5vw,52px);font-weight:700;text-align:center;line-height:1.15;}
-h1 .gold{color:var(--gold);}
-.lead{font-family:'Tiro Bangla';font-size:18px;line-height:1.7;color:rgba(245,240,236,.78);text-align:center;max-width:640px;margin:18px auto 0;}
-.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:36px 0 8px;}
-.pill{font-family:'Tiro Bangla';font-size:16px;padding:10px 20px;border-radius:999px;border:1px solid rgba(232,168,56,.4);background:rgba(245,240,236,.04);color:var(--cream);cursor:pointer;transition:all .18s ease;}
+.topbar{position:sticky;top:0;z-index:60;background:rgba(26,17,24,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(232,168,56,.16);}
+.wrapbar{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;}
+.brand{font-family:'Fraunces','Tiro Bangla',serif;font-size:20px;font-weight:700;color:var(--cream);text-decoration:none;white-space:nowrap;}
+.brand .g{color:var(--gold);}
+.topnav{display:flex;gap:26px;}
+.topnav a{font-family:'Tiro Bangla',serif;font-size:15.5px;color:rgba(245,240,236,.78);text-decoration:none;transition:color .15s ease;}
+.topnav a:hover{color:var(--gold);}
+.ctapill{font-family:'DM Sans','Tiro Bangla',sans-serif;font-size:14px;font-weight:700;padding:10px 22px;border-radius:999px;background:var(--maroon);border:1px solid var(--gold);color:var(--cream);text-decoration:none;box-shadow:0 0 22px rgba(122,0,63,.55);transition:filter .15s ease;}
+.ctapill:hover{filter:brightness(1.15);}
+.wrap{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 24px 80px;}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end;padding:84px 0 48px;}
+.eyebrow{display:flex;align-items:center;gap:10px;font-family:'DM Sans';letter-spacing:.2em;font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;margin-bottom:18px;}
+.eyebrow .line{width:34px;height:1px;background:var(--gold);display:inline-block;}
+.display{font-family:'Fraunces','Tiro Bangla',serif;font-size:clamp(42px,6.5vw,74px);font-weight:700;line-height:1.12;color:var(--cream);}
+.uwrap{position:relative;display:inline-block;}
+.uwrap .stroke{position:absolute;left:-2%;bottom:-14px;width:104%;height:16px;}
+.hero-right{padding-bottom:8px;}
+.lead{font-family:'Tiro Bangla',serif;font-size:17px;line-height:1.85;color:rgba(245,240,236,.78);max-width:460px;}
+.hero-cta{display:flex;align-items:center;gap:26px;margin-top:26px;flex-wrap:wrap;}
+.btn{font-family:'DM Sans','Tiro Bangla',sans-serif;font-size:15px;font-weight:700;text-decoration:none;border-radius:999px;transition:filter .15s ease;}
+.btn .arr{font-family:'DM Sans';margin-left:4px;}
+.btn.solid{background:var(--maroon);border:1px solid var(--gold);color:var(--cream);padding:14px 26px;box-shadow:0 0 26px rgba(122,0,63,.6);}
+.btn.solid:hover{filter:brightness(1.18);}
+.btn.ghost{color:var(--gold);padding:8px 0;border-bottom:1px solid rgba(232,168,56,.5);}
+.btn.ghost:hover{border-color:var(--gold);color:#F5D28B;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(232,168,56,.22);border-bottom:1px solid rgba(232,168,56,.22);}
+.stats>div{padding:30px 8px 26px;text-align:center;border-left:1px solid rgba(232,168,56,.16);}
+.stats>div:first-child{border-left:none;}
+.stats .num{display:block;font-family:'Fraunces','Tiro Bangla',serif;font-size:38px;font-weight:700;color:var(--gold);}
+.stats .lbl{display:block;font-family:'Tiro Bangla',serif;font-size:14.5px;color:rgba(245,240,236,.62);margin-top:6px;}
+.sechead{margin-top:76px;}
+.sechead h2{font-family:'Fraunces','Tiro Bangla',serif;font-size:clamp(28px,4vw,40px);font-weight:700;margin-top:2px;}
+.sechead .sub{font-family:'Tiro Bangla',serif;font-size:15.5px;color:rgba(245,240,236,.6);margin-top:8px;}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start;margin:30px 0 8px;}
+.pill{font-family:'Tiro Bangla',serif;font-size:16px;padding:10px 20px;border-radius:999px;border:1px solid rgba(232,168,56,.4);background:rgba(245,240,236,.04);color:var(--cream);cursor:pointer;transition:all .18s ease;}
 .pill:hover{border-color:var(--gold);color:var(--gold);}
 .pill.active{background:var(--maroon);border-color:var(--gold);color:var(--cream);box-shadow:0 0 24px rgba(122,0,63,.7);}
 .pill .n{opacity:.6;font-family:'DM Sans';font-size:13px;margin-left:5px;}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:28px;}
-.card{background:rgba(18,7,15,.82);border:1px solid rgba(232,168,56,.28);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:border-color .18s ease, transform .18s ease;}
-.card:hover{border-color:rgba(232,168,56,.7);transform:translateY(-2px);}
+.pill.sub{font-size:14px;padding:6px 14px;}
+#subpills{margin-top:8px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:28px;}
+.card{background:rgba(18,7,15,.82);border:1px solid rgba(232,168,56,.26);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .18s ease, transform .18s ease, box-shadow .18s ease;}
+.card:hover{border-color:rgba(232,168,56,.65);transform:translateY(-3px);box-shadow:0 10px 34px rgba(122,0,63,.28);}
 .meta{display:flex;gap:8px;flex-wrap:wrap;}
 .chip{font-family:'DM Sans';font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;}
-.chip.cat{background:rgba(122,0,63,.55);color:var(--cream);border:1px solid rgba(232,168,56,.35);}
 .chip.type{background:rgba(232,168,56,.14);color:var(--gold);border:1px solid rgba(232,168,56,.4);}
 .card h3{font-family:'Fraunces','Tiro Bangla',serif;font-size:20px;line-height:1.35;color:var(--cream);}
-.card p{font-family:'Tiro Bangla';font-size:15.5px;line-height:1.65;color:rgba(245,240,236,.75);flex:1;}
+.card p{font-family:'Tiro Bangla',serif;font-size:15.5px;line-height:1.7;color:rgba(245,240,236,.75);flex:1;}
+.cardfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;border-top:1px solid rgba(232,168,56,.14);padding-top:13px;}
 .src{font-family:'DM Sans';font-size:12.5px;color:rgba(245,240,236,.45);}
-.open{font-family:'DM Sans';font-weight:700;font-size:14px;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(232,168,56,.4);align-self:flex-start;padding-bottom:2px;}
-.open:hover{border-color:var(--gold);color:#F5D28B;}
+.open{font-family:'DM Sans';font-weight:700;font-size:14px;color:var(--gold);text-decoration:none;white-space:nowrap;transition:color .15s ease;}
+.open:hover{color:#F5D28B;}
 .empty{display:none;text-align:center;font-family:'Tiro Bangla';color:rgba(245,240,236,.6);padding:40px 0;}
-footer{margin-top:56px;padding-top:28px;border-top:1px solid rgba(232,168,56,.25);text-align:center;}
-footer .who{font-family:'Fraunces','Tiro Bangla',serif;font-size:17px;color:var(--cream);}
-footer .slogan{font-family:'DM Sans';font-size:12px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;margin-top:6px;}
-footer .note{font-family:'Tiro Bangla';font-size:14px;color:rgba(245,240,236,.55);margin-top:10px;}
-@media(max-width:640px){.wrap{padding:36px 16px 60px}.grid{grid-template-columns:1fr}}
-.pill.sub{font-size:10px;padding:3px 9px;letter-spacing:.06em;}
-#subpills{margin-top:8px;}
+.about{margin-top:72px;padding:34px 36px;border:1px solid rgba(232,168,56,.32);border-radius:20px;background:radial-gradient(ellipse 70% 90% at 20% 0%, rgba(122,0,63,.28), transparent 60%),rgba(18,7,15,.6);}
+.about h2{font-family:'Fraunces','Tiro Bangla',serif;font-size:26px;color:var(--gold);margin-bottom:12px;}
+.about p{font-family:'Tiro Bangla',serif;font-size:16px;line-height:1.9;color:var(--cream);}
+.about .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;}
+.btn.about1{background:var(--maroon);border:1px solid var(--gold);color:var(--cream);padding:11px 20px;font-size:14px;}
+.btn.aboutg{background:transparent;border:1px solid rgba(232,168,56,.5);color:var(--gold);padding:11px 20px;font-size:14px;}
+.btn.aboutg:hover{border-color:var(--gold);}
+.foot{margin-top:64px;border-top:1px solid rgba(232,168,56,.25);}
+.foot-in{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding:34px 0 10px;flex-wrap:wrap;}
+.foot .who{font-family:'Fraunces','Tiro Bangla',serif;font-size:17px;color:var(--cream);}
+.foot .slogan{font-family:'DM Sans';font-size:12px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;margin-top:6px;}
+.foot .note{font-family:'Tiro Bangla',serif;font-size:14px;color:rgba(245,240,236,.55);margin-top:10px;max-width:380px;}
+.socials{display:flex;gap:12px;flex-wrap:wrap;}
+.socials a{font-family:'DM Sans','Tiro Bangla',sans-serif;font-size:13.5px;font-weight:700;padding:10px 18px;border-radius:999px;border:1px solid rgba(232,168,56,.45);color:var(--gold);text-decoration:none;transition:background .15s ease,color .15s ease;}
+.socials a:hover{background:var(--maroon);color:var(--cream);}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:26px;padding:52px 0 36px;align-items:start;}.topnav{display:none;}.stats{grid-template-columns:repeat(2,1fr);}.stats>div:nth-child(3){border-left:none;}.stats>div:nth-child(n+3){border-top:1px solid rgba(232,168,56,.16);}.about{padding:26px 22px;}}
+@media(max-width:640px){.wrap{padding:0 16px 60px;}.grid{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
 <div class="glow"></div>
-<div class="wrap">
-<header>
-<p class="eyebrow">Curated by Mehedi Akram · LinkedIn Ghostwriter</p>
-<h1>LinkedIn<br><span class="gold">Pathshala</span></h1>
-<p class="lead">LinkedIn প্রোফাইল অপটিমাইজেশন, কনটেন্ট রাইটিং আর পার্সোনাল ব্র্যান্ডিং শেখার সেরা ফ্রি কোর্স, গাইড, টেমপ্লেট আর ভিডিও — ক্যাটাগরি ধরে সাজানো।</p>
+<header class="topbar" id="top">
+  <div class="wrapbar">
+    <a class="brand" href="#top">LinkedIn <span class="g">Pathshala</span></a>
+    <nav class="topnav">
+      <a href="#resources">রিসোর্স</a>
+      <a href="#resources">ক্যাটাগরি</a>
+      <a href="#about">আমার কথা</a>
+    </nav>
+    <a class="ctapill" href="#resources">শুরু করুন</a>
+  </div>
 </header>
-<nav class="pills" id="pills"></nav>
-<nav class="pills" id="subpills"></nav>
-<main class="grid" id="grid"></main>
-<p class="empty" id="empty">এই ক্যাটাগরিতে কিছু নেই।</p>
-<section style="max-width:900px;margin:44px auto 6px;padding:26px 30px;border:1px solid rgba(232,168,56,.35);border-radius:16px;background:rgba(122,0,63,.12);">
-<h2 style="font-family:'Fraunces',serif;font-size:22px;color:#E8A838;margin:0 0 10px;">আমার সম্পর্কে</h2>
-<p style="font-family:'Tiro Bangla',serif;font-size:16px;line-height:1.9;color:#F5F0EC;margin:0;">আমি <strong>Mehedi Akram</strong> — LinkedIn Ghostwriter ও প্রোফাইল-অপটিমাইজেশন কনসালট্যান্ট। এখন পর্যন্ত ৭৯টা প্রোফাইল অডিট করেছি, আর এখন AI Automation SaaS Agency Founder দের জন্য গোস্টরাইটিং করবো। পার্সোনাল ব্র্যান্ড তৈরি করা, লিংকডইন প্রোফাইল অপটিমাইজেশন বা ফ্রী অডিট রিপোর্ট নিয়ে কথা বলতে চাইলে সরাসরি যোগাযোগ করুন।</p>
-<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;">
-<a href="https://www.linkedin.com/in/mehediakram" target="_blank" rel="noopener" style="font-family:'DM Sans',sans-serif;font-size:14px;padding:10px 18px;border-radius:999px;border:1px solid #E8A838;color:#E8A838;text-decoration:none;">LinkedIn — Mehedi Akram</a>
-<a href="https://wa.me/8801971525922" target="_blank" rel="noopener" style="font-family:'DM Sans',sans-serif;font-size:14px;padding:10px 18px;border-radius:999px;border:1px solid #E8A838;color:#E8A838;text-decoration:none;">WhatsApp এ মেসেজ করুন</a>
-<a href="https://mehedi143.substack.com" target="_blank" rel="noopener" style="font-family:'DM Sans',sans-serif;font-size:14px;padding:10px 18px;border-radius:999px;border:1px solid #E8A838;color:#E8A838;text-decoration:none;">Substack নিউজলেটার</a>
-</div>
-</section>
-<footer>
-<p class="who">Mehedi Akram</p>
-<p class="slogan">Think Clearly · Write Boldly</p>
-<p class="note">সব রিসোর্স ফ্রি। লিংকটা যাদের কাজে লাগবে তাদের সাথে শেয়ার করতে পারেন।</p>
-</footer>
+<div class="wrap">
+  <section class="hero">
+    <div class="hero-left">
+      <p class="eyebrow"><span class="line"></span>Curated by Mehedi Akram</p>
+      <h1 class="display">LinkedIn শিখুন<br>বাংলায়, <span class="uwrap">ফ্রিতে<svg class="stroke" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 C 55 3, 145 3, 196 8" stroke="#E8A838" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg></span></h1>
+    </div>
+    <div class="hero-right">
+      <p class="lead">LinkedIn প্রোফাইল অপটিমাইজেশন, কনটেন্ট রাইটিং আর পার্সোনাল ব্র্যান্ডিং শেখার সেরা ফ্রি কোর্স, গাইড, টেমপ্লেট আর ভিডিও — ক্যাটাগরি ধরে সাজানো।</p>
+      <div class="hero-cta">
+        <a class="btn solid" href="#resources">রিসোর্স দেখুন <span class="arr">→</span></a>
+        <a class="btn ghost" href="#about">আমার কথা <span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="stats">
+    <div><span class="num" id="st1"></span><span class="lbl">প্রকাশিত রিসোর্স</span></div>
+    <div><span class="num" id="st2"></span><span class="lbl">ক্যাটাগরি</span></div>
+    <div><span class="num" id="st3"></span><span class="lbl">ফ্রি কোর্স</span></div>
+    <div><span class="num" id="st4"></span><span class="lbl">সম্পূর্ণ ফ্রি</span></div>
+  </section>
+  <section class="resources" id="resources">
+    <div class="sechead">
+      <p class="eyebrow"><span class="line"></span>রিসোর্স লাইব্রেরি</p>
+      <h2>ক্যাটাগরি ধরে বাছাই</h2>
+      <p class="sub">প্রতিটি রিসোর্স ফ্রি। ক্যাটাগরি বেছে নিয়ে ঠিক যেটা দরকার সেটাই খুঁজে নিন।</p>
+    </div>
+    <nav class="pills" id="pills"></nav>
+    <nav class="pills" id="subpills"></nav>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty">এই ক্যাটাগরিতে কিছু নেই।</p>
+  </section>
+  <section class="about" id="about">
+    <h2>আমার সম্পর্কে</h2>
+    <p>আমি <strong>Mehedi Akram</strong> — LinkedIn Ghostwriter ও প্রোফাইল-অপটিমাইজেশন কনসালট্যান্ট। এখন পর্যন্ত ৭৯টা প্রোফাইল অডিট করেছি, আর এখন AI Automation SaaS Agency Founder দের জন্য গোস্টরাইটিং করবো। পার্সোনাল ব্র্যান্ড তৈরি করা, লিংকডইন প্রোফাইল অপটিমাইজেশন বা ফ্রী অডিট রিপোর্ট নিয়ে কথা বলতে চাইলে সরাসরি যোগাযোগ করুন।</p>
+    <div class="row">
+      <a class="btn about1" href="https://www.linkedin.com/in/mehediakram" target="_blank" rel="noopener">LinkedIn — Mehedi Akram</a>
+      <a class="btn aboutg" href="https://wa.me/8801971525922" target="_blank" rel="noopener">WhatsApp এ মেসেজ করুন</a>
+      <a class="btn aboutg" href="https://mehedi143.substack.com" target="_blank" rel="noopener">Substack নিউজলেটার</a>
+    </div>
+  </section>
+  <footer class="foot">
+    <div class="foot-in">
+      <div>
+        <p class="who">Mehedi Akram</p>
+        <p class="slogan">Think Clearly · Write Boldly</p>
+        <p class="note">সব রিসোর্স ফ্রি। লিংকটা যাদের কাজে লাগবে তাদের সাথে শেয়ার করতে পারেন।</p>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/mehediakram" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://wa.me/8801971525922" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://mehedi143.substack.com" target="_blank" rel="noopener">Substack</a>
+      </div>
+    </div>
+  </footer>
 </div>
 <script>
+
 const MAINS=[
 {id:"all",label:"সব"},
 {id:"profile",label:"লিংকডইন প্রোফাইল অপটিমাইজেশন"},
@@ -160,7 +243,7 @@ const R=[
 {c:"headline",g:"profile",t:"গাইড",n:"LinkedIn Headline Templates for 2026: Character Limits + 9 Formats",d:"২২০-অক্ষরের নতুন হেডলাইন লিমিট + ৯টা ফরম্যাট, উদাহরণসহ — রোল + রেজাল্ট + প্রুফ প্যাটার্ন।",s:"Growleads · Malay Gupta",u:"https://growleads.io/blog/best-linkedin-headline-templates-in-2025/"},
 ];
 R.forEach(r=>{const el=document.createElement("article");el.className="card";el.dataset.g=r.g;el.dataset.cat=r.c;
-el.innerHTML=`<div class="meta"><span class="chip type">${r.t}</span></div><h3>${r.n}</h3><p>${r.d}</p><span class="src">${r.s}</span><a class="open" href="${r.u}" target="_blank" rel="noopener">খুলুন →</a>`;grid.appendChild(el);});
+el.innerHTML=`<div class="meta"><span class="chip type">${r.t}</span></div><h3>${r.n}</h3><p>${r.d}</p><div class="cardfoot"><span class="src">${r.s}</span><a class="open" href="${r.u}" target="_blank" rel="noopener">খুলুন →</a></div>`;grid.appendChild(el);});
 const gc={};document.querySelectorAll(".card").forEach(el=>{MAINS.forEach(m=>{const c=el.dataset.cat,g=el.dataset.g;const on=(m.id==="all")||(m.id==="mine"?c==="mine":(c!=="mine"&&g===m.id));if(on)gc[m.id]=(gc[m.id]||0)+1;});});
 MAINS.forEach(m=>{const b=document.createElement("button");b.className="pill"+(m.id==="all"?" active":"");b.innerHTML=`${m.label}<span class="n">${gc[m.id]||0}</span>`;b.onclick=()=>{act={g:m.id,c:null};document.querySelectorAll("#pills .pill").forEach(p=>p.classList.remove("active"));b.classList.add("active");renderSubs();apply();};pills.appendChild(b);});
 function renderSubs(){
@@ -181,6 +264,15 @@ function renderSubs(){
 }
 function apply(){let shown=0;document.querySelectorAll(".card").forEach(c=>{const on=inMain(c)&&(!act.c||c.dataset.cat===act.c);c.style.display=on?"":"none";if(on)shown++;});empty.style.display=shown?"none":"block";}
 renderSubs();apply();
+
+</script>
+<script>
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+document.getElementById('st1').textContent=bn(R.length);
+document.getElementById('st2').textContent=bn(MAINS.filter(m=>m.id!=='all').length);
+document.getElementById('st3').textContent=bn(R.filter(r=>r.c==='course').length);
+document.getElementById('st4').textContent='১০০%';
+
 </script>
 </body>
 </html>
