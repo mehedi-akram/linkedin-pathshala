@@ -162,7 +162,7 @@ MAINS.forEach(m=>{const b=document.createElement("button");b.className="pill"+(m
 function renderSubs(){
  subp.innerHTML="";
  let list=[];
- if(act.g==="all"){list=CATS.map(c=>({c,n:[...document.querySelectorAll(".card")].filter(el=>el.dataset.cat===c.id).length}));}
+ if(act.g==="all"){subp.innerHTML="";return;}
  else if(act.g==="mine"){list=[];}
  else{list=CATS.filter(c=>c.p===act.g).map(c=>({c,n:[...document.querySelectorAll(".card")].filter(el=>el.dataset.g===act.g&&el.dataset.cat===c.id).length}));}
  list=list.filter(x=>x.n>0);
