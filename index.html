@@ -53,7 +53,7 @@ body{background:var(--ink);color:var(--cream);font-family:'DM Sans','Tiro Bangla
 .btn .arr{font-family:'DM Sans';margin-left:4px;}
 .btn.solid{background:var(--maroon);border:1px solid var(--gold);color:var(--cream);padding:14px 26px;box-shadow:0 0 26px rgba(122,0,63,.6);}
 .btn.solid:hover{filter:brightness(1.18);}
-.btn.ghost{color:var(--gold);padding:6px 4px 10px;border-bottom:1px solid rgba(232,168,56,.5);line-height:1.9;}
+.btn.ghost{color:var(--gold);padding:12px 22px;border:1px solid rgba(232,168,56,.5);border-radius:999px;line-height:1.6;}
 .btn.ghost:hover{border-color:var(--gold);color:#F5D28B;}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(232,168,56,.22);border-bottom:1px solid rgba(232,168,56,.22);}
 .stats>div{padding:30px 8px 26px;text-align:center;border-left:1px solid rgba(232,168,56,.16);}
@@ -132,8 +132,8 @@ body{background:var(--ink);color:var(--cream);font-family:'DM Sans','Tiro Bangla
   <section class="stats">
     <div><span class="num" id="st1"></span><span class="lbl">প্রকাশিত রিসোর্স</span></div>
     <div><span class="num" id="st2"></span><span class="lbl">ক্যাটাগরি</span></div>
-    <div><span class="num" id="st3"></span><span class="lbl">ফ্রি কোর্স</span></div>
-    <div><span class="num" id="st4"></span><span class="lbl" id="st4l">সম্পূর্ণ ফ্রি</span></div>
+    <div><span class="num" id="st3"></span><span class="lbl">ফ্রি</span></div>
+    <div><span class="num" id="st4"></span><span class="lbl">পেইড</span></div>
   </section>
   <section class="resources" id="resources">
     <div class="sechead">
@@ -223,7 +223,7 @@ const R=[
  {c:"branding",g:"branding",t:"গাইড",n:"Personal Branding Worksheet (Copy & Use)",d:"৫ সেকশনের প্রম্পট-ওয়ার্কশিট: নিশ, গল্প-প্রুফ, ভ্যালু, ভ্যালু প্রপ, এক লাইনের ব্র্যান্ড স্টেটমেন্ট।",s:"Entrepreneurs HQ",u:"https://entrepreneurshq.com/personal-branding-worksheet/"},
  {c:"branding",g:"branding",t:"গাইড",n:"Personal Brand on LinkedIn: ৯ ধাপ",d:"৯ ধাপে ব্র্যান্ড গড়ার গাইড — dos-don'ts, পোস্টিং আর মেজারমেন্টসহ।",s:"Hey Sid",u:"https://www.heysid.com/resources/how-to-build-a-powerful-personal-brand-on-linkedin-in-2026"},
 {c:"bd",g:"branding",t:"গাইড",n:"LinkedIn দিয়ে পার্সোনাল ব্র্যান্ড বিল্ড করার ১০টি টিপস",d:"বাংলায় ১০টা কার্যকর টিপস — প্রোফাইল, হেডলাইন, About, কিওয়ার্ড, কনটেন্ট আর নেটওয়ার্কিং।",s:"Apple Mahmud Riyad",u:"https://applemahmudriyad.com/linkedin-personal-brand-building-tips/"},
-{c:"course",g:"branding",t:"কোর্স",pf:"ফ্রিমিয়াম",n:"Introduction to Personal Branding — University of Virginia",d:"৬ মডিউলের বিগিনার কোর্স — নিজের ব্র্যান্ড বেসিক থেকে গড়া শেখায়, ফ্রি অডিট। ৪.৪/৫ (৮,৯০০+ রিভিউ)।",s:"Coursera · UVA",u:"https://www.coursera.org/learn/personal-branding"},
+{c:"course",g:"branding",t:"কোর্স",n:"Introduction to Personal Branding — University of Virginia",d:"৬ মডিউলের বিগিনার কোর্স — নিজের ব্র্যান্ড বেসিক থেকে গড়া শেখায়, ফ্রি অডিট। ৪.৪/৫ (৮,৯০০+ রিভিউ)।",s:"Coursera · UVA",u:"https://www.coursera.org/learn/personal-branding"},
 {c:"headline",g:"profile",t:"গাইড",n:"50+ LinkedIn Headline Examples That Get You Recruited",d:"৫-পার্ট ফর্মুলা, ৫০+ টেমপ্লেট, ২২০ ক্যারেক্টার কীভাবে ভরবেন।",s:"Jobscan",u:"https://www.jobscan.co/blog/impactful-linkedin-headline-examples/"},
 {c:"headline",g:"profile",t:"গাইড",n:"How to Write a Professional LinkedIn Headline [+ Examples]",d:"হেডলাইনের কাঠামো আর এক্সাম্পল — recruiter-এর চোখে কী দেখায়।",s:"HubSpot",u:"https://blog.hubspot.com/sales/how-to-write-an-effective-linkedin-headline"},
 {c:"about",g:"profile",t:"গাইড",n:"LinkedIn About Section (2026): Templates + Examples That Convert",d:"About-এর ফুল ন্যারেটিভ — হুক, প্রুফ, CTA; টেমপ্লেটসহ।",s:"CareerBldr",u:"https://careerbldr.com/blog/linkedin-about-section-guide/"},
@@ -272,9 +272,9 @@ const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 document.getElementById('st1').textContent=bn(R.length);
 document.getElementById('st2').textContent=bn(MAINS.filter(m=>m.id!=='all').length);
 document.getElementById('st3').textContent=bn(R.filter(r=>r.c==='course').length);
-const paid=R.filter(r=>r.pf==='পেইড').length,frem=R.filter(r=>r.pf==='ফ্রিমিয়াম').length;
-document.getElementById('st4').textContent=bn(R.length-paid-frem);
-document.getElementById('st4l').textContent=`সম্পূর্ণ ফ্রি (পেইড ${bn(paid)}, ফ্রিমিয়াম ${bn(frem)})`;
+const paid=R.filter(r=>r.pf==='পেইড').length;
+document.getElementById('st3').textContent=bn(R.length-paid);
+document.getElementById('st4').textContent=bn(paid);
 
 </script>
 </body>
