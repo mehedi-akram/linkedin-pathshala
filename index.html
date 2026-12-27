@@ -53,7 +53,7 @@ body{background:var(--ink);color:var(--cream);font-family:'DM Sans','Tiro Bangla
 .btn .arr{font-family:'DM Sans';margin-left:4px;}
 .btn.solid{background:var(--maroon);border:1px solid var(--gold);color:var(--cream);padding:14px 26px;box-shadow:0 0 26px rgba(122,0,63,.6);}
 .btn.solid:hover{filter:brightness(1.18);}
-.btn.ghost{color:var(--gold);padding:8px 0;border-bottom:1px solid rgba(232,168,56,.5);}
+.btn.ghost{color:var(--gold);padding:6px 4px 10px;border-bottom:1px solid rgba(232,168,56,.5);line-height:1.9;}
 .btn.ghost:hover{border-color:var(--gold);color:#F5D28B;}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(232,168,56,.22);border-bottom:1px solid rgba(232,168,56,.22);}
 .stats>div{padding:30px 8px 26px;text-align:center;border-left:1px solid rgba(232,168,56,.16);}
@@ -75,7 +75,7 @@ body{background:var(--ink);color:var(--cream);font-family:'DM Sans','Tiro Bangla
 .card:hover{border-color:rgba(232,168,56,.65);transform:translateY(-3px);box-shadow:0 10px 34px rgba(122,0,63,.28);}
 .meta{display:flex;gap:8px;flex-wrap:wrap;}
 .chip{font-family:'DM Sans';font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;}
-.chip.type{background:rgba(232,168,56,.14);color:var(--gold);border:1px solid rgba(232,168,56,.4);}
+.chip.pay{border:1px solid rgba(228,85,122,.55);color:#E4768F;}.chip.fm{border:1px solid rgba(232,168,56,.55);color:var(--gold);}.chip.type{background:rgba(232,168,56,.14);color:var(--gold);border:1px solid rgba(232,168,56,.4);}
 .card h3{font-family:'Fraunces','Tiro Bangla',serif;font-size:20px;line-height:1.35;color:var(--cream);}
 .card p{font-family:'Tiro Bangla',serif;font-size:15.5px;line-height:1.7;color:rgba(245,240,236,.75);flex:1;}
 .cardfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;border-top:1px solid rgba(232,168,56,.14);padding-top:13px;}
@@ -119,7 +119,7 @@ body{background:var(--ink);color:var(--cream);font-family:'DM Sans','Tiro Bangla
   <section class="hero">
     <div class="hero-left">
       <p class="eyebrow"><span class="line"></span>Curated by Mehedi Akram</p>
-      <h1 class="display">LinkedIn শিখুন<br>বাংলায়, <span class="uwrap">ফ্রিতে<svg class="stroke" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 C 55 3, 145 3, 196 8" stroke="#E8A838" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg></span></h1>
+      <h1 class="display">LinkedIn শিখুন<br><span class="uwrap">ফ্রিতে<svg class="stroke" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 C 55 3, 145 3, 196 8" stroke="#E8A838" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg></span></h1>
     </div>
     <div class="hero-right">
       <p class="lead">LinkedIn প্রোফাইল অপটিমাইজেশন, কনটেন্ট রাইটিং আর পার্সোনাল ব্র্যান্ডিং শেখার সেরা ফ্রি কোর্স, গাইড, টেমপ্লেট আর ভিডিও — ক্যাটাগরি ধরে সাজানো।</p>
@@ -133,7 +133,7 @@ body{background:var(--ink);color:var(--cream);font-family:'DM Sans','Tiro Bangla
     <div><span class="num" id="st1"></span><span class="lbl">প্রকাশিত রিসোর্স</span></div>
     <div><span class="num" id="st2"></span><span class="lbl">ক্যাটাগরি</span></div>
     <div><span class="num" id="st3"></span><span class="lbl">ফ্রি কোর্স</span></div>
-    <div><span class="num" id="st4"></span><span class="lbl">সম্পূর্ণ ফ্রি</span></div>
+    <div><span class="num" id="st4"></span><span class="lbl" id="st4l">সম্পূর্ণ ফ্রি</span></div>
   </section>
   <section class="resources" id="resources">
     <div class="sechead">
@@ -150,7 +150,7 @@ body{background:var(--ink);color:var(--cream);font-family:'DM Sans','Tiro Bangla
     <h2>আমার সম্পর্কে</h2>
     <p>আমি <strong>Mehedi Akram</strong> — LinkedIn Ghostwriter ও প্রোফাইল-অপটিমাইজেশন কনসালট্যান্ট। এখন পর্যন্ত ৭৯টা প্রোফাইল অডিট করেছি, আর এখন AI Automation SaaS Agency Founder দের জন্য গোস্টরাইটিং করবো। পার্সোনাল ব্র্যান্ড তৈরি করা, লিংকডইন প্রোফাইল অপটিমাইজেশন বা ফ্রী অডিট রিপোর্ট নিয়ে কথা বলতে চাইলে সরাসরি যোগাযোগ করুন।</p>
     <div class="row">
-      <a class="btn about1" href="https://www.linkedin.com/in/mehediakram" target="_blank" rel="noopener">LinkedIn — Mehedi Akram</a>
+      <a class="btn aboutg" href="https://www.linkedin.com/in/mehediakram" target="_blank" rel="noopener">LinkedIn — Mehedi Akram</a>
       <a class="btn aboutg" href="https://wa.me/8801971525922" target="_blank" rel="noopener">WhatsApp এ মেসেজ করুন</a>
       <a class="btn aboutg" href="https://mehedi143.substack.com" target="_blank" rel="noopener">Substack নিউজলেটার</a>
     </div>
@@ -160,7 +160,7 @@ body{background:var(--ink);color:var(--cream);font-family:'DM Sans','Tiro Bangla
       <div>
         <p class="who">Mehedi Akram</p>
         <p class="slogan">Think Clearly · Write Boldly</p>
-        <p class="note">সব রিসোর্স ফ্রি। লিংকটা যাদের কাজে লাগবে তাদের সাথে শেয়ার করতে পারেন।</p>
+        
       </div>
       <div class="socials">
         <a href="https://www.linkedin.com/in/mehediakram" target="_blank" rel="noopener">LinkedIn</a>
@@ -194,9 +194,9 @@ const pills=document.getElementById("pills"),subp=document.getElementById("subpi
 let act={g:"all",c:null};
 function inMain(el){const c=el.dataset.cat,g=el.dataset.g;if(act.g==="all")return true;if(act.g==="mine")return c==="mine";return c!=="mine"&&g===act.g;}
 const R=[
-{c:"bd",g:"profile",t:"বই",n:"লিংকড-ইনে ক্যারিয়ার",d:"পুরো বইটাই লিংকডইন-স্পেসিফিক — চ্যাপ্টার ধরে ধরে লেখা, স্ক্রিনশট, চেকলিস্ট ও সামারিসহ।",s:"আব্দুল্লাহ আল মামুন · রুশদা প্রকাশ",u:"https://www.rokomari.com/book/437331/linkdin-e-career"},
-{c:"bd",g:"branding",t:"বই",n:"পার্সোনাল ব্র্যান্ডিং",d:"লিংকডইনসহ পার্সোনাল ব্র্যান্ড গড়ার জনপ্রিয় বাংলা বই — রকমারিতে ৫৯ রিভিউ।",s:"তাজদীন হাসান, সোহান হায়দার, রাফিদ চৌধুরী · অদম্য প্রকাশ",u:"https://www.rokomari.com/book/209998/পার্সোনাল-ব্র্যান্ডিং"},
-{c:"bd",g:"content",t:"বই",n:"লিংকডইন মার্কেটিং",d:"চাকরির প্রতিযোগিতায় লিংকডইনকে হাতিয়ার বানানোর বাংলা বই।",s:"প্রলয় হাসান · জ্ঞানকোষ প্রকাশনী",u:"https://www.rokomari.com/book/286863/linkdin-marketing"},
+{c:"bd",g:"profile",t:"বই",pf:"পেইড",n:"লিংকড-ইনে ক্যারিয়ার",d:"পুরো বইটাই লিংকডইন-স্পেসিফিক — চ্যাপ্টার ধরে ধরে লেখা, স্ক্রিনশট, চেকলিস্ট ও সামারিসহ।",s:"আব্দুল্লাহ আল মামুন · রুশদা প্রকাশ",u:"https://www.rokomari.com/book/437331/linkdin-e-career"},
+{c:"bd",g:"branding",t:"বই",pf:"পেইড",n:"পার্সোনাল ব্র্যান্ডিং",d:"লিংকডইনসহ পার্সোনাল ব্র্যান্ড গড়ার জনপ্রিয় বাংলা বই — রকমারিতে ৫৯ রিভিউ।",s:"তাজদীন হাসান, সোহান হায়দার, রাফিদ চৌধুরী · অদম্য প্রকাশ",u:"https://www.rokomari.com/book/209998/পার্সোনাল-ব্র্যান্ডিং"},
+{c:"bd",g:"content",t:"বই",pf:"পেইড",n:"লিংকডইন মার্কেটিং",d:"চাকরির প্রতিযোগিতায় লিংকডইনকে হাতিয়ার বানানোর বাংলা বই।",s:"প্রলয় হাসান · জ্ঞানকোষ প্রকাশনী",u:"https://www.rokomari.com/book/286863/linkdin-marketing"},
 {c:"bd",g:"profile",t:"গাইড",n:"লিংকডইন প্রোফাইল সেটআপ ও অপটিমাইজেশন (A to Z)",d:"বাংলায় ধাপে ধাপে পুরো গাইড — ফটো, হেডলাইন, About, কাস্টম URL থেকে প্রোফাইল SEO পর্যন্ত।",s:"JhotpotInfo",u:"https://www.jhotpotinfo.com/2025/03/a-to-z.html"},
 {c:"bd",g:"profile",t:"গাইড",n:"লিংকডইন প্রোফাইল অপটিমাইজ করার নিয়ম",d:"বাংলায় ধাপে ধাপে অপটিমাইজেশন — ছবি, হেডলাইন, কিওয়ার্ড, স্কিল, রেকমেন্ডেশন আর কাস্টম URL পর্যন্ত।",s:"Ordinary CC",u:"https://www.ordinarycc.com/2026/01/blog-post.html"},
 {c:"bd",g:"profile",t:"গাইড",n:"কিভাবে একটি লিংকডইন প্রোফাইল তৈরি করবেন",d:"একদম শূন্য থেকে প্রফেশনাল প্রোফাইল — বাংলায় নতুনদের জন্য।",s:"Times IT",u:"https://timesitbd.com/blog/kivabe-akti-linkedin-profile-make-korben/"},
@@ -223,7 +223,7 @@ const R=[
  {c:"branding",g:"branding",t:"গাইড",n:"Personal Branding Worksheet (Copy & Use)",d:"৫ সেকশনের প্রম্পট-ওয়ার্কশিট: নিশ, গল্প-প্রুফ, ভ্যালু, ভ্যালু প্রপ, এক লাইনের ব্র্যান্ড স্টেটমেন্ট।",s:"Entrepreneurs HQ",u:"https://entrepreneurshq.com/personal-branding-worksheet/"},
  {c:"branding",g:"branding",t:"গাইড",n:"Personal Brand on LinkedIn: ৯ ধাপ",d:"৯ ধাপে ব্র্যান্ড গড়ার গাইড — dos-don'ts, পোস্টিং আর মেজারমেন্টসহ।",s:"Hey Sid",u:"https://www.heysid.com/resources/how-to-build-a-powerful-personal-brand-on-linkedin-in-2026"},
 {c:"bd",g:"branding",t:"গাইড",n:"LinkedIn দিয়ে পার্সোনাল ব্র্যান্ড বিল্ড করার ১০টি টিপস",d:"বাংলায় ১০টা কার্যকর টিপস — প্রোফাইল, হেডলাইন, About, কিওয়ার্ড, কনটেন্ট আর নেটওয়ার্কিং।",s:"Apple Mahmud Riyad",u:"https://applemahmudriyad.com/linkedin-personal-brand-building-tips/"},
-{c:"course",g:"branding",t:"কোর্স",n:"Introduction to Personal Branding — University of Virginia",d:"৬ মডিউলের বিগিনার কোর্স — নিজের ব্র্যান্ড বেসিক থেকে গড়া শেখায়, ফ্রি অডিট। ৪.৪/৫ (৮,৯০০+ রিভিউ)।",s:"Coursera · UVA",u:"https://www.coursera.org/learn/personal-branding"},
+{c:"course",g:"branding",t:"কোর্স",pf:"ফ্রিমিয়াম",n:"Introduction to Personal Branding — University of Virginia",d:"৬ মডিউলের বিগিনার কোর্স — নিজের ব্র্যান্ড বেসিক থেকে গড়া শেখায়, ফ্রি অডিট। ৪.৪/৫ (৮,৯০০+ রিভিউ)।",s:"Coursera · UVA",u:"https://www.coursera.org/learn/personal-branding"},
 {c:"headline",g:"profile",t:"গাইড",n:"50+ LinkedIn Headline Examples That Get You Recruited",d:"৫-পার্ট ফর্মুলা, ৫০+ টেমপ্লেট, ২২০ ক্যারেক্টার কীভাবে ভরবেন।",s:"Jobscan",u:"https://www.jobscan.co/blog/impactful-linkedin-headline-examples/"},
 {c:"headline",g:"profile",t:"গাইড",n:"How to Write a Professional LinkedIn Headline [+ Examples]",d:"হেডলাইনের কাঠামো আর এক্সাম্পল — recruiter-এর চোখে কী দেখায়।",s:"HubSpot",u:"https://blog.hubspot.com/sales/how-to-write-an-effective-linkedin-headline"},
 {c:"about",g:"profile",t:"গাইড",n:"LinkedIn About Section (2026): Templates + Examples That Convert",d:"About-এর ফুল ন্যারেটিভ — হুক, প্রুফ, CTA; টেমপ্লেটসহ।",s:"CareerBldr",u:"https://careerbldr.com/blog/linkedin-about-section-guide/"},
@@ -243,9 +243,10 @@ const R=[
 {c:"headline",g:"profile",t:"গাইড",n:"LinkedIn Headline Templates for 2026: Character Limits + 9 Formats",d:"২২০-অক্ষরের নতুন হেডলাইন লিমিট + ৯টা ফরম্যাট, উদাহরণসহ — রোল + রেজাল্ট + প্রুফ প্যাটার্ন।",s:"Growleads · Malay Gupta",u:"https://growleads.io/blog/best-linkedin-headline-templates-in-2025/"},
 ];
 R.forEach(r=>{const el=document.createElement("article");el.className="card";el.dataset.g=r.g;el.dataset.cat=r.c;
-el.innerHTML=`<div class="meta"><span class="chip type">${r.t}</span></div><h3>${r.n}</h3><p>${r.d}</p><div class="cardfoot"><span class="src">${r.s}</span><a class="open" href="${r.u}" target="_blank" rel="noopener">খুলুন →</a></div>`;grid.appendChild(el);});
+el.innerHTML=`<div class="meta"><span class="chip type">${r.t}</span>${r.pf?`<span class="chip ${r.pf==="পেইড"?"pay":"fm"}">${r.pf}</span>`:""}</div><h3>${r.n}</h3><p>${r.d}</p><div class="cardfoot"><span class="src">${r.s}</span><a class="open" href="${r.u}" target="_blank" rel="noopener">খুলুন →</a></div>`;grid.appendChild(el);});
 const gc={};document.querySelectorAll(".card").forEach(el=>{MAINS.forEach(m=>{const c=el.dataset.cat,g=el.dataset.g;const on=(m.id==="all")||(m.id==="mine"?c==="mine":(c!=="mine"&&g===m.id));if(on)gc[m.id]=(gc[m.id]||0)+1;});});
-MAINS.forEach(m=>{const b=document.createElement("button");b.className="pill"+(m.id==="all"?" active":"");b.innerHTML=`${m.label}<span class="n">${gc[m.id]||0}</span>`;b.onclick=()=>{act={g:m.id,c:null};document.querySelectorAll("#pills .pill").forEach(p=>p.classList.remove("active"));b.classList.add("active");renderSubs();apply();};pills.appendChild(b);});
+MAINS.forEach(m=>{const b=document.createElement("button");b.className="pill"+(m.id==="all"?" active":"");b.dataset.mid=m.id;b.innerHTML=`${m.label}<span class="n">${gc[m.id]||0}</span>`;b.onclick=()=>{act={g:m.id,c:null};document.querySelectorAll("#pills .pill").forEach(p=>p.classList.remove("active"));b.classList.add("active");renderSubs();apply();pillVis();};pills.appendChild(b);});
+function pillVis(){document.querySelectorAll("#pills .pill").forEach(p=>{const id=p.dataset.mid;p.style.display=(act.g==="all"||id==="all"||id===act.g)?"":"none";});}
 function renderSubs(){
  subp.innerHTML="";
  let list=[];
@@ -263,7 +264,7 @@ function renderSubs(){
  subp.style.display="flex";
 }
 function apply(){let shown=0;document.querySelectorAll(".card").forEach(c=>{const on=inMain(c)&&(!act.c||c.dataset.cat===act.c);c.style.display=on?"":"none";if(on)shown++;});empty.style.display=shown?"none":"block";}
-renderSubs();apply();
+renderSubs();apply();pillVis();
 
 </script>
 <script>
@@ -271,7 +272,9 @@ const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 document.getElementById('st1').textContent=bn(R.length);
 document.getElementById('st2').textContent=bn(MAINS.filter(m=>m.id!=='all').length);
 document.getElementById('st3').textContent=bn(R.filter(r=>r.c==='course').length);
-document.getElementById('st4').textContent='১০০%';
+const paid=R.filter(r=>r.pf==='পেইড').length,frem=R.filter(r=>r.pf==='ফ্রিমিয়াম').length;
+document.getElementById('st4').textContent=bn(R.length-paid-frem);
+document.getElementById('st4l').textContent=`সম্পূর্ণ ফ্রি (পেইড ${bn(paid)}, ফ্রিমিয়াম ${bn(frem)})`;
 
 </script>
 </body>
